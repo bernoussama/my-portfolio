@@ -1,0 +1,30 @@
+---
+/**
+ * Temporary homepage strip for downhill-bike leaderboard traffic.
+ * Remove this file and its <LeaderboardBanner slot="banner" /> usage on index.astro when retiring.
+ */
+const href = 'https://x.com/bernoussama';
+---
+
+<a
+	class="leaderboard-banner block w-full border-b-2 border-[var(--border-color)] px-4 py-3 sm:px-8 lg:px-16 text-center no-underline transition-colors"
+	href={href}
+	target="_blank"
+	rel="noopener noreferrer"
+>
+	<span class="mx-auto block max-w-6xl font-mono text-xs sm:text-sm font-bold leading-snug tracking-tight">
+		came from the downhill bike leaderboard? yeah, i scripted it — @bernoussama on X
+	</span>
+</a>
+
+<style>
+	.leaderboard-banner {
+		background-color: rgb(var(--color-fg));
+		color: rgb(var(--color-surface));
+	}
+
+	.leaderboard-banner:hover {
+		background-color: rgb(var(--color-primary));
+		color: rgb(var(--color-on-primary));
+	}
+</style>

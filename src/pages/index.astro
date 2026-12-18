@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import LeaderboardBanner from '../components/LeaderboardBanner.astro';
 import ProjectCard from '../components/ProjectCard.astro';
 import { featuredProjects } from '../data/projects';
 
@@ -26,11 +27,13 @@ const latestPosts = Object.entries(
 ---
 
 <Layout>
+	<LeaderboardBanner slot="banner" />
 	<!-- BEGIN: HeroSection -->
 	<section class="mb-8">
 		<p class="text-base mb-4 font-semibold">Hi,</p>
 		<p class="text-base leading-relaxed mb-6">
 			This is <span class="border-b-1 border-[var(--border-color)] font-bold">Oussama Bernou</span>, building end-to-end software across <span class="text-blue-500 font-bold">Go</span>, <span class="bg-blue-600 text-white px-1 rounded font-bold">TS</span> / <span class="bg-yellow-400 text-black px-1 rounded font-bold">JS</span>, and <span class="font-bold text-slate-600 dark:text-slate-400">Python</span>.
+			Find me on <a class="border-b-1 border-[var(--border-color)] font-bold hover:text-blue-500" href="https://x.com/bernoussama" target="_blank" rel="noopener noreferrer">X @bernoussama</a>.
 		</p>
 	</section>
 	<!-- END: HeroSection -->
