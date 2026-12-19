@@ -2,6 +2,8 @@
 import NavBar from '../components/NavBar.astro';
 import Footer from '../components/Footer.astro';
 import '../../style.css';
+
+const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 ---
 
 <!doctype html>
@@ -59,6 +61,7 @@ import '../../style.css';
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 	<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet" />
 	<link rel="icon" href="/images/favicon.png">
+	<link rel="canonical" href={canonicalURL} />
 </head>
 
 <body class="min-h-screen">
